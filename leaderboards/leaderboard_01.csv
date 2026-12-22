@@ -1,0 +1,8 @@
+timestamp,experiment,val_pr_auc,n_features,notes
+16:33:25,v0_baseline_lgb,0.490175,42,ilk baseline
+16:36:08,v2_full,0.49019,68,tum yeni featurelar
+16:36:10,v2_top95pct,0.49039,26,top 26 feature (gain %95)
+16:36:12,v2_no_dist_interaction,0.491053,61,mesafe interactionlari cikarildi
+16:36:15,v2_no_coldstart_feat,0.488653,63,cold-start featurelari cikarildi
+16:36:20,v2_tuned_params,0.487957,68,"lr=0.03, leaves=127, depth=8"
+16:36:28,v2_conservative,0.48942,68,"lr=0.02, leaves=95, depth=unlimited, high_reg"

@@ -1,0 +1,10 @@
+ts,experiment,temporal_val,n_features,notes
+18:10:44,REF_optuna_lgb,0.49847,42,LB=0.51565
+18:10:44,REF_autogluon_L2,0.51834,0,LB=? (henuz submit edilmedi)
+18:11:02,v7_lgb_baseline,0.48756,68,"leaves=248,lr=0.021,rounds=256"
+18:11:23,CatBoost,0.492476,68,"depth=8,lr=0.03,iters=230"
+18:14:48,ExtraTrees,0.478996,68,"n_est=800,depth=20"
+18:14:59,HistGBM,0.487753,68,"iters=180,leaves=128"
+18:15:14,LGB_seed2026,0.488188,68,"seed=2026,rounds=257"
+18:15:14,ENS_best,0.491596,68,blend: CatBoost+LGB_s2026
+18:23:14,Stacking_LogReg,0.492369,68,5-model L2 stacking

@@ -1,0 +1,6 @@
+ts,experiment,temporal_val,n_features,notes
+16:51:07,REF_baseline_lgb,0.490175,42,ilk baseline OOF
+16:51:07,REF_optuna_best_lgb,0.49847,42,leaves=248 lr=0.021 → LB=0.51565
+16:51:07,REF_autogluon_L2,0.51834,0,autogluon best_quality → LB=?
+16:51:23,v6_baseline_v3params,0.487561,78,"leaves=248,lr=0.021,rounds=285"
+17:04:28,v6_optuna_best,0.491338,78,"lr=0.0268,leaves=177,rounds=310"
